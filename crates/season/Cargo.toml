@@ -1,0 +1,15 @@
+[package]
+name = "season"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+il2.workspace = true
+game.workspace = true
+tor.workspace = true
+kit.workspace = true
+common.workspace = true
+# the costume of the minigames (`dress`)
+atlas-base.workspace = true
+miniz_oxide = "0.8"

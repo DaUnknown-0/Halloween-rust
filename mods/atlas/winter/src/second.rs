@@ -1,0 +1,35 @@
+//! The table of the second half of the winter games. A few names open another game at the second station.
+use crate::*;
+
+static GAMES: &[Game] = &[
+    Game("recipe", "", |_| Box::<recipe::Recipe>::default()),
+    Game("handpump", "", |s| if s % 2 == 0 { Box::<fuel::Pump>::default() } else { Box::<fuel::Funnel>::default() }),
+    Game("funnel", "", |_| Box::<fuel::Funnel>::default()),
+    Game("measure", "", |_| Box::<watering::Watering>::default()),
+    Game("snap", "", |_| Box::<snap::Snap>::default()),
+    Game("chestnuts", "", |_| Box::<chestnuts::Chestnuts>::default()),
+    Game("stickroast", "", |_| Box::<marshmallow::Marshmallow>::default()),
+    Game("pullstart", "", |_| Box::<pull_start::PullStart>::default()),
+    Game("orders", "", |_| Box::<cocoa::Cocoa>::default()),
+    Game("matchlight", "", |_| Box::<matches::Matches>::default()),
+    Game("skipass", "", |_| Box::<ski_pass::SkiPass>::default()),
+    Game("cablebrake", "", |_| Box::<cable_brake::CableBrake>::default()),
+    Game("geartrain", "", |_| Box::<gear_train::GearTrain>::default()),
+    Game("swing", "", |_| Box::<swing::Swing>::default()),
+    Game("snowcannon", "", |_| Box::<snow_cannon::SnowCannon>::default()),
+    Game("shovel", "", |_| Box::<shovel::Shovel>::default()),
+    Game("brakewheel", "", |_| Box::<brake_wheel::BrakeWheel>::default()),
+    Game("siren", "", |_| Box::<siren::Siren>::default()),
+    Game("thaw", "", |_| Box::<thaw::Thaw>::default()),
+    Game("windgauge", "", |_| Box::<wind_gauge::WindGauge>::default()),
+    Game("chop", "", |s| if s % 2 == 0 { Box::<chop::Chop>::default() } else { Box::<stoke::Stoke>::default() }),
+    Game("stoke", "", |_| Box::<stoke::Stoke>::default()),
+    Game("infusion", "", |_| Box::<infusion::Guests>::default()),
+    Game("taproom", "", |_| Box::<taproom::Taproom>::default()),
+    Game("snowprobe", "", |s| if s < 1 { Box::<snow_probe::SnowProbe>::default() } else { Box::<snow_probe::RiskBoard>::default() }),
+    Game("riskboard", "", |_| Box::<snow_probe::RiskBoard>::default()),
+    Game("skiwax", "", |_| Box::<ski_wax::SkiWax>::default()),
+    Game("resurface", "", |_| Box::<resurface::Resurface>::default()),
+    Game("chute", "", |s| if s % 2 == 0 { Box::<chute::Jam>::default() } else { Box::<chute::Sort>::default() }),
+];
+pub fn start() { games::add(GAMES); warm_up::start(); }

@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RustMod>halloween</RustMod>
+    <!-- fields that only others write or look for -->
+    <NoWarn>$(NoWarn);CS0169;CS0649;CS0414</NoWarn></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="AmongUs.GameLibs.Steam" Version="2024.10.29" />
+    <PackageReference Include="BepInEx.IL2CPP.MSBuild" Version="2.1.0-rc.1" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+[package]
+name = "atlas-parts"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+atlas-base.workspace = true
+atlas-mechanics = { path = "../mechanics" }
+atlas-winter = { path = "../winter" }
+atlas-worlds = { path = "../worlds" }
+atlas-show = { path = "../show" }
+
+[features]
+play = ["atlas-mechanics/play", "atlas-winter/play", "atlas-worlds/play"]

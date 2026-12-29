@@ -1,0 +1,53 @@
+//! What lives and moves on the maps, and the sabotages of the maps: package `worlds` of AUFTRAG_ATLAS.md.
+mod air;
+mod ambience;
+pub mod between;
+mod birds;
+mod blaze;
+mod dusk;
+mod emergency;
+pub mod ferry;
+pub mod fireworks;
+mod hive;
+mod lanterns;
+mod laser;
+mod lookout;
+mod park;
+mod park_fun;
+mod planetarium;
+mod rex;
+mod runaway;
+mod scanner;
+mod shows;
+mod smoke;
+mod task_fx;
+mod ticket;
+mod train;
+mod trees;
+mod weather;
+pub use train::speed as train_speed;
+
+pub fn start() {
+    trees::start();
+    laser::start();
+    scanner::start();
+    planetarium::start();
+    rex::start();
+    dusk::start();
+    birds::start();
+    lanterns::start();
+    lookout::start();
+    park::start();
+    park_fun::start();
+    fireworks::start();
+    ferry::start();
+    weather::start();
+    blaze::start();
+    ambience::start();
+    task_fx::start();
+    train::start();
+    ticket::start();
+    runaway::start();
+    smoke::start();
+    hive::start();
+}

@@ -1,0 +1,16 @@
+[package]
+name = "atlas-worlds"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+il2.workspace = true
+game.workspace = true
+tor.workspace = true
+kit.workspace = true
+common.workspace = true
+atlas-base.workspace = true
+
+[features]
+play = ["atlas-base/play"]

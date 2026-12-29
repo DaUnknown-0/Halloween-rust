@@ -1,0 +1,19 @@
+[package]
+name = "hw-spooks"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+il2.workspace = true
+game.workspace = true
+tor.workspace = true
+kit.workspace = true
+common.workspace = true
+season.workspace = true
+hw-base.workspace = true
+atlas-base.workspace = true
+
+[features]
+# the minigames play themselves, for tests
+play = []

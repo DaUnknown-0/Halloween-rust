@@ -1,0 +1,17 @@
+[package]
+name = "dll-halloween"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "halloween"
+crate-type = ["cdylib"]
+
+[dependencies]
+il2.workspace = true
+hw-main = { path = "../main", features = ["all"] }
+
+[features]
+# the minigames play themselves, for tests
+play = ["hw-main/selfplay"]

@@ -1,0 +1,33 @@
+[package]
+name = "hw-main"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+il2.workspace = true
+game.workspace = true
+tor.workspace = true
+kit.workspace = true
+common.workspace = true
+season.workspace = true
+hw-base.workspace = true
+atlas-parts.workspace = true
+hw-looks = { path = "../looks", optional = true }
+hw-candy = { path = "../candy", optional = true }
+hw-play = { path = "../play", optional = true }
+hw-spooks = { path = "../spooks", optional = true }
+hw-hollowmere = { path = "../hollowmere", optional = true }
+hw-maps = { path = "../maps", optional = true }
+
+# Every part can be built alone, so that work on one of them does not stop the others.
+[features]
+all = ["looks", "candy", "play", "spooks", "hollowmere", "maps"]
+looks = ["dep:hw-looks"]
+candy = ["dep:hw-candy"]
+play = ["dep:hw-play"]
+spooks = ["dep:hw-spooks"]
+hollowmere = ["dep:hw-hollowmere"]
+maps = ["dep:hw-maps"]
+# the minigames play themselves
+selfplay = ["hw-spooks?/play", "hw-hollowmere?/play", "hw-maps?/play"]
