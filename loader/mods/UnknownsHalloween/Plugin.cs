@@ -3,7 +3,7 @@ using BepInEx;
 
 namespace UnknownsHalloween;
 
-[BepInPlugin("com.daunknown.unknownshalloween", "Unknown's Halloween", "1.4.0")]
+[BepInPlugin("com.daunknown.unknownshalloween", "Unknown's Halloween", "2.0.0")]
 [BepInProcess("Among Us.exe")]
 [BepInDependency("me.eisbison.theotherroles")]
 [BepInDependency("com.tormod.unknownscollection")]
